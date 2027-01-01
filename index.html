@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d3b2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kiarra Workout">
+<title>Kiarra Workout</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap"><h1>Kiarra Workout</h1><p id="sub"></p></div></header>
+<main class="wrap" id="view"></main>
+<div id="rest" hidden><span id="restTime"></span><button id="restAdd">+30s</button><button id="restSkip">Skip</button></div>
+<nav><div class="wrap">
+  <button data-tab="train">Train</button><button data-tab="activate">Activate</button><button data-tab="stretch">Stretch</button><button data-tab="progress">Progress</button>
+  <button data-tab="settings">Settings</button>
+</div></nav>
+<dialog id="dlg"></dialog>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
